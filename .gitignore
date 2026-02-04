@@ -8,3 +8,6 @@ dist/*
 package.json
 
 __pycache__/
+.claude/
+.DS_Store
+Pipfile.lock
